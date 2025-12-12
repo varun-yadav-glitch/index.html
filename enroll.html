@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enroll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>BrightFuture Learning</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="testimonials.html">Testimonials</a>
+        </nav>
+    </header>
+
+    <!-- Enrollment Form -->
+    <div class="container">
+        <h2>Course Enrollment</h2>
+        <!-- Notice action points to payment.html -->
+        <form action="payment.html" method="get">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Course:</label>
+            <select name="course">
+                <option value="web">Web Development Basics</option>
+                <option value="java">Java Programming Essentials</option>
+                <option value="c">Data Structures in C</option>
+            </select>
+
+            <button type="submit">Submit Enrollment</button>
+        </form>
+    </div>
+</body>
+</html>
